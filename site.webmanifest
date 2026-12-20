@@ -1,6 +1,6 @@
 {
-  "name": "Global Run: 100 Gates",
-  "short_name": "Global Run",
+  "name": "GLOBRUN: 100 Gates",
+  "short_name": "GLOBRUN",
   "start_url": "/global-run-100-gates/",
   "scope": "/global-run-100-gates/",
   "display": "browser",

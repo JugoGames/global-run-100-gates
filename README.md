@@ -1,6 +1,6 @@
 # global-run-100-gates
 
-Offizielle Website zum Spiel **Global Run 100 Gates** (GitHub Pages): `https://jugogames.github.io/global-run-100-gates/`
+Offizielle Website zum Spiel **GLOBRUN: 100 Gates** (GitHub Pages): `https://jugogames.github.io/global-run-100-gates/`
 
 - `index.html` – Willkommen / Spielseite mit Wegweisern
 - `datenschutz.html` – Datenschutzerklärung und Impressum (Deutsch/Englisch)  
